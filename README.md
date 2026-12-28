@@ -37,3 +37,24 @@ pnpm dev
 [10]: https://github.com/features/actions
 [11]: https://vercel.com/
 [12]: https://github.com/Open-Source-Bazaar/Open-Source-Bazaar.github.io/actions/workflows/self-scan.yml
+
+### 重建 WuHan-2020 新冠救援信息平台前台页面以开放数据存档
+
+- 前端参考：https://github.com/wuhan2020/WebApp
+- 后端数据：新冠救援信息平台
+
+### Reward currency
+
+TQT $
+
+### Reward amount
+
+225
+
+### Reward payer
+
+水歌 <tech-query@fcc-cd.dev>
+
+### Task source
+
+https://open-source-bazaar.feishu.cn/record/XUNPrGFufeyTS4cNHEIckgWQnmb
